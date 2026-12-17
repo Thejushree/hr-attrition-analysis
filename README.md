@@ -111,4 +111,4 @@ README.md
 
 ## Author
 
-Thejushree K J | Python · Excel · Power BI
+Thejushree K J | Python · Power BI
